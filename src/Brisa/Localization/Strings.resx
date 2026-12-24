@@ -271,4 +271,6 @@
   <data name="ExitGuardMixedTunnel" xml:space="preserve"><value>Brisa's tunnel is still running alongside another WireSock tunnel. Close the other tunnel and retry exiting. Brisa will stay open.</value></data>
   <data name="ExitGuardStopFailed" xml:space="preserve"><value>The native tunnel could not be stopped safely. The app will stay open.</value></data>
   <data name="ExitGuardDisconnectUnconfirmed" xml:space="preserve"><value>Disconnection could not be confirmed. The app will stay open.</value></data>
+  <data name="MinimizeWindow" xml:space="preserve"><value>Minimize</value></data>
+  <data name="CloseWindow" xml:space="preserve"><value>Close</value></data>
 </root>
