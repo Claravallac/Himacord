@@ -45,33 +45,18 @@ class QuickInstallTests(unittest.TestCase):
             self.assertGreaterEqual(len(jumps), 5, name)
             for _, anchor in jumps:
                 self.assertIn(anchor, slugs, f'{name}: broken jump link #{anchor}')
-            self.assertIn('```powershell', readme, name)
 
-    def test_readme_bootstraps_use_the_short_one_liner_and_link_the_pinned_guide(self):
-        snippet = 'irm https://raw.githubusercontent.com/insxnsive/brisa/brisa/scripts/install.ps1 | iex'
+    def test_readmes_do_not_install_upstream_and_the_guide_stays_pinned(self):
+        # Himacord is a fork without its own releases. The upstream one-liner in a README
+        # would install vanilla Brisa, so the READMEs must not offer it.
         guide = (ROOT / 'docs/install.md').read_text(encoding='utf-8')
-        # O aviso de que o comando não é para o Prompt de Comando: cada idioma diz isso com as
-        # suas próprias palavras, então o padrão acompanha a página.
-        for name, not_command_prompt in (
-            ('README.en.md', r'not (?:Command Prompt|cmd[.]exe)'),
-            ('README.md', r'[nN][aã]o (?:no Prompt de Comando|no cmd[.]exe)'),
-        ):
-            readme = (ROOT / name).read_text(encoding='utf-8')
-            self.assertEqual(re.findall(r'```powershell\n(.*?)\n```', readme, re.DOTALL), [snippet], name)
-            # O guia fixado precisa ser alcançável a partir da instalação; o índice de docs
-            # também aponta para ele, então a contagem é de pelo menos um.
-            self.assertGreaterEqual(readme.count('](docs/install.md)'), 1, name)
-            self.assertIn('Windows PowerShell', readme, name)
-            self.assertRegex(readme, not_command_prompt)
         pinned_blocks = re.findall(r'```powershell\n(.*?)\n```', guide, re.DOTALL)
         self.assertEqual(len(pinned_blocks), 1)
-        pinned = pinned_blocks[0]
         pinned_url = r'https://raw[.]githubusercontent[.]com/insxnsive/brisa/[0-9a-f]{40}/scripts/install[.]ps1'
-        self.assertRegex(pinned, pinned_url)
+        self.assertRegex(pinned_blocks[0], pinned_url)
         for name in ('README.md', 'README.en.md'):
             readme = (ROOT / name).read_text(encoding='utf-8')
-            self.assertNotRegex(readme, pinned_url)
-            self.assertNotIn(pinned, readme)
+            self.assertNotIn('scripts/install.ps1', readme, name)
 
     def test_readme_download_path_stays_windows_only(self):
         # A 1.0.0 distribui o app nativo do Windows. Um destaque de build para macOS na primeira
