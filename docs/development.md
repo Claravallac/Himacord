@@ -11,7 +11,7 @@ python packaging/test.py
 python packaging/package.py
 ```
 
-Artifacts are written to `artifacts/releases/`. Packaging builds the Node coordinator and Proton helper, publishes a self-contained WPF app, collects license notices and source, then creates the installer and portable ZIP with Velopack 1.2.158.
+Artifacts are written to `artifacts/releases/`. Packaging builds the Node coordinator and Proton helper, publishes a framework-dependent WPF app (it needs the .NET 10 Desktop Runtime, which Setup installs when missing), collects license notices and source, then creates the installer and portable ZIP with Velopack 1.2.158.
 
 The Node distribution's `LICENSE` must sit beside `node.exe` when packaging. Use the official Windows Node distribution rather than copying the executable on its own.
 

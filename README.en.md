@@ -57,6 +57,7 @@ Connecting and disconnecting close and reopen Discord. Leave any call first.
 ## Requirements
 
 - Windows x64, ideally Windows 11.
+- [.NET 10 Desktop Runtime](https://dotnet.microsoft.com/download/dotnet/10.0). Setup downloads it if missing; for the portable build, install it first.
 - Administrator rights to connect or disconnect.
 - [WireSock Secure Connect SDK](https://wiresock.net/wiresock-sdk), downloaded on the first connection if missing.
 - [WebView2 Runtime](https://developer.microsoft.com/microsoft-edge/webview2/) for Proton's verification.

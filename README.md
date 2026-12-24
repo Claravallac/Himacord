@@ -57,6 +57,7 @@ Conectar e desconectar fecham e reabrem o Discord. Saia de qualquer chamada ante
 ## Requisitos
 
 - Windows x64, de preferência o Windows 11.
+- [.NET 10 Desktop Runtime](https://dotnet.microsoft.com/download/dotnet/10.0). O instalador baixa se faltar; na versão portátil, instale antes.
 - Permissão de administrador para conectar ou desconectar.
 - [WireSock Secure Connect SDK](https://wiresock.net/wiresock-sdk), baixado na primeira conexão se faltar.
 - [WebView2 Runtime](https://developer.microsoft.com/microsoft-edge/webview2/) para a verificação da Proton.

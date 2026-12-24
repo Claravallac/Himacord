@@ -50,10 +50,10 @@ def stderr_tail(path, limit=2000):
 
 def check(app_directory):
     app = Path(app_directory).resolve()
-    required = ('Brisa.exe', 'System.dll', 'runtime/node.exe', 'backend/backend.cjs',
+    required = ('Brisa.exe', 'Brisa.dll', 'runtime/node.exe', 'backend/backend.cjs',
                 'resources/extra/proton-confgen/proton-confgen.exe')
     if any(not (app / name).is_file() for name in required):
-        raise ValueError('Expected a complete self-contained Brisa payload, not a fixture backend')
+        raise ValueError('Expected a complete Brisa payload, not a fixture backend')
     scratch = os.environ.get('TMPDIR') or tempfile.gettempdir()
     with tempfile.TemporaryDirectory(prefix='brisa-production-startup-', dir=scratch) as temporary:
         base = Path(temporary) / 'Brisa'

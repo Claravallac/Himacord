@@ -21,7 +21,7 @@ class StartupProbeTests(unittest.TestCase):
         self.assertIsNotNone(node)
         with tempfile.TemporaryDirectory(prefix='brisa-persistent-peer-', dir=os.environ.get('TMPDIR')) as temporary:
             app = Path(temporary)
-            for name in ('Brisa.exe', 'System.dll', 'resources/extra/proton-confgen/proton-confgen.exe'):
+            for name in ('Brisa.exe', 'Brisa.dll', 'resources/extra/proton-confgen/proton-confgen.exe'):
                 target = app / name
                 target.parent.mkdir(parents=True, exist_ok=True)
                 target.write_bytes(b'fixture marker, never executed')

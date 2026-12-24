@@ -1,4 +1,4 @@
-"""Build Brisa's self-contained Windows installer, portable app and source archive."""
+"""Build Brisa's framework-dependent Windows installer, portable app and source archive."""
 from pathlib import Path
 import argparse
 import hashlib
@@ -273,7 +273,7 @@ def package(skip_build=False, output=None, version=None, allow_dirty=False):
         run([tool('go'), 'build', '-trimpath',
              '-ldflags=-s -w -X protonvpn-wg-confgen/internal/constants.ClientVersion=' + proton_version,
              '-o', 'build/proton-confgen.exe', './cmd/protonvpn-wg'], cwd=REPO / 'tools/proton-confgen')
-        run([tool('dotnet'), 'publish', PROJECT, '-c', 'Release', '-r', 'win-x64', '--self-contained', 'true',
+        run([tool('dotnet'), 'publish', PROJECT, '-c', 'Release', '-r', 'win-x64', '--self-contained', 'false',
              '-p:PublishSingleFile=false', '-p:PublishReadyToRun=true', '-p:Version=' + version, '-o', publish])
     validate_publish(publish)
     if dest.exists():
@@ -306,6 +306,8 @@ def package(skip_build=False, output=None, version=None, allow_dirty=False):
     run([tool('dotnet'), 'tool', 'run', 'vpk', 'pack', '--packId', 'Brisa', '--packVersion', version,
          '--packTitle', 'Brisa', '--packAuthors', 'insxnsive; GoLiveBypass contributors', '--packDir', dest,
          '--mainExe', 'Brisa.exe', '--channel', 'win', '--runtime', 'win-x64', '--delta', 'None',
+         # The .NET runtime is not bundled: Setup installs it when the PC lacks it.
+         '--framework', 'net10.0-x64-desktop',
          '--icon', REPO / 'src/Brisa/Assets/Brisa.ico', '--shortcuts', 'StartMenuRoot',
          '--releaseNotes', notes_path, '--outputDir', release, '--skip-updates'])
     copy(dest / 'source.zip', release / ('Brisa-' + version + '-source.zip'))
