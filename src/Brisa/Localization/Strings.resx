@@ -5,14 +5,14 @@
   <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
   <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
 
-  <data name="AppTitle" xml:space="preserve"><value>Brisa</value></data>
+  <data name="AppTitle" xml:space="preserve"><value>Himacord</value></data>
   <data name="HomeTitle" xml:space="preserve"><value>Home</value></data>
   <data name="SettingsTitle" xml:space="preserve"><value>Settings</value></data>
   <data name="Back" xml:space="preserve"><value>Back</value></data>
   <data name="General" xml:space="preserve"><value>General</value></data>
   <data name="StartWithWindows" xml:space="preserve"><value>Start with Windows</value></data>
-  <data name="AutoConnect" xml:space="preserve"><value>Connect when Brisa opens</value></data>
-  <data name="CloseToTrayNote" xml:space="preserve"><value>Closing the window keeps Brisa running in the tray. Use Exit in the tray menu to quit.</value></data>
+  <data name="AutoConnect" xml:space="preserve"><value>Connect when Himacord opens</value></data>
+  <data name="CloseToTrayNote" xml:space="preserve"><value>Closing the window keeps Himacord running in the tray. Use Exit in the tray menu to quit.</value></data>
   <data name="ThemeLabel" xml:space="preserve"><value>Theme</value></data>
   <data name="ThemeSystem" xml:space="preserve"><value>System</value></data>
   <data name="ThemeLight" xml:space="preserve"><value>Light</value></data>
@@ -53,13 +53,13 @@
   <data name="StatusUnavailable" xml:space="preserve"><value>Unavailable</value></data>
   <data name="StatusAdministratorRequired" xml:space="preserve"><value>Administrator required</value></data>
   <data name="RestartAsAdministrator" xml:space="preserve"><value>Restart as administrator</value></data>
-  <data name="ElevationCanceled" xml:space="preserve"><value>Windows did not grant administrator rights. Brisa is still running without them.</value></data>
-  <data name="ElevationWrongUser" xml:space="preserve"><value>Brisa must run as the same Windows account. Sign in to Windows with an administrator account, or ask one to enable Start with Windows for you.</value></data>
-  <data name="StartupElevationCanceled" xml:space="preserve"><value>Start with Windows and Connect when Brisa opens need administrator rights once. Nothing was changed.</value></data>
-  <data name="StartupElevationNeedsAdmin" xml:space="preserve"><value>This Windows account cannot start Brisa elevated. Start with Windows stays as it was.</value></data>
+  <data name="ElevationCanceled" xml:space="preserve"><value>Windows did not grant administrator rights. Himacord is still running without them.</value></data>
+  <data name="ElevationWrongUser" xml:space="preserve"><value>Himacord must run as the same Windows account. Sign in to Windows with an administrator account, or ask one to enable Start with Windows for you.</value></data>
+  <data name="StartupElevationCanceled" xml:space="preserve"><value>Start with Windows and Connect when Himacord opens need administrator rights once. Nothing was changed.</value></data>
+  <data name="StartupElevationNeedsAdmin" xml:space="preserve"><value>This Windows account cannot start Himacord elevated. Start with Windows stays as it was.</value></data>
   <data name="StatusError" xml:space="preserve"><value>Couldn’t load status</value></data>
   <data name="StatusDisconnected" xml:space="preserve"><value>Disconnected</value></data>
-  <data name="ExitBrisa" xml:space="preserve"><value>Exit Brisa</value></data>
+  <data name="ExitBrisa" xml:space="preserve"><value>Exit Himacord</value></data>
   <data name="SignIn" xml:space="preserve"><value>Sign In</value></data>
   <data name="Account" xml:space="preserve"><value>Account</value></data>
   <data name="Automatic" xml:space="preserve"><value>Automatic</value></data>
@@ -78,23 +78,23 @@
   <data name="UpdateIdle" xml:space="preserve"><value>Updates are checked automatically.</value></data>
   <data name="UpdateChecking" xml:space="preserve"><value>Checking for updates…</value></data>
   <data name="UpdateDownloading" xml:space="preserve"><value>Downloading update…</value></data>
-  <data name="UpdateUpToDate" xml:space="preserve"><value>Brisa is up to date.</value></data>
-  <data name="UpdateReadyOnExit" xml:space="preserve"><value>An update will install when you exit Brisa.</value></data>
-  <data name="UpdateReadyVersion" xml:space="preserve"><value>Brisa {0} will install when you exit.</value></data>
+  <data name="UpdateUpToDate" xml:space="preserve"><value>Himacord is up to date.</value></data>
+  <data name="UpdateReadyOnExit" xml:space="preserve"><value>An update will install when you exit Himacord.</value></data>
+  <data name="UpdateReadyVersion" xml:space="preserve"><value>Himacord {0} will install when you exit.</value></data>
   <data name="SignOut" xml:space="preserve"><value>Sign Out</value></data>
   <data name="AccountSubtitle" xml:space="preserve"><value>Your Proton account.</value></data>
   <data name="NewToProton" xml:space="preserve"><value>New to Proton?</value></data>
   <data name="CreateFreeAccount" xml:space="preserve"><value>Create a Free Account</value></data>
   <data name="SignUpHelp" xml:space="preserve"><value>Open https://account.protonvpn.com/signup?plan=free in your browser to create an account.</value></data>
   <data name="AccountOperationStopping" xml:space="preserve"><value>The account operation is still stopping. Please try going back again.</value></data>
-  <data name="RouteStateChanged" xml:space="preserve"><value>The connection state changed while choosing a route. Your selection was not applied. Try again when Brisa is idle.</value></data>
+  <data name="RouteStateChanged" xml:space="preserve"><value>The connection state changed while choosing a route. Your selection was not applied. Try again when Himacord is idle.</value></data>
   <data name="DetailOptimizing" xml:space="preserve"><value>Choosing the best route for your selection…</value></data>
   <data name="Backend.INVALID_CREDENTIALS" xml:space="preserve"><value>The Proton username or password was rejected.</value></data>
   <data name="Backend.START_CLIENT_EXITED" xml:space="preserve"><value>WireSock started and then stopped right away. Try another route, or check that WireSock is installed correctly.</value></data>
-  <data name="Backend.PROFILE_HOOKS" xml:space="preserve"><value>This WireGuard file contains commands (such as PreUp or PostUp). Brisa never runs those. Remove them and import the file again.</value></data>
-  <data name="Backend.SDK_INSTALL_SUPERVISION_LOST" xml:space="preserve"><value>WireSock installation status is unknown. Restart Brisa before trying again.</value></data>
-  <data name="Backend.STOP_NOT_CONFIRMED" xml:space="preserve"><value>The native-owned tunnel could not be stopped safely. Brisa will stay open. Check the tunnel status before retrying.</value></data>
-  <data name="Backend.STOP_NOT_CONFIRMED_DISCORD_CLOSED" xml:space="preserve"><value>Discord was closed, but the native-owned tunnel could not be stopped safely. Brisa will stay open. Check the tunnel status before reopening Discord.</value></data>
+  <data name="Backend.PROFILE_HOOKS" xml:space="preserve"><value>This WireGuard file contains commands (such as PreUp or PostUp). Himacord never runs those. Remove them and import the file again.</value></data>
+  <data name="Backend.SDK_INSTALL_SUPERVISION_LOST" xml:space="preserve"><value>WireSock installation status is unknown. Restart Himacord before trying again.</value></data>
+  <data name="Backend.STOP_NOT_CONFIRMED" xml:space="preserve"><value>The native-owned tunnel could not be stopped safely. Himacord will stay open. Check the tunnel status before retrying.</value></data>
+  <data name="Backend.STOP_NOT_CONFIRMED_DISCORD_CLOSED" xml:space="preserve"><value>Discord was closed, but the native-owned tunnel could not be stopped safely. Himacord will stay open. Check the tunnel status before reopening Discord.</value></data>
   <data name="Backend.STOP_NOT_CONFIRMED_OR_CLOSED" xml:space="preserve"><value>Discord or the tunnel could not be stopped safely. Close Discord and try disconnecting again.</value></data>
   <data name="DiscordTraffic" xml:space="preserve"><value>Discord traffic</value></data>
   <data name="DiscordTrafficChart" xml:space="preserve"><value>Discord traffic chart</value></data>
@@ -128,14 +128,14 @@
   <data name="SdkInstallerOpen" xml:space="preserve"><value>The WireSock installer is still open. Finish or cancel it in the Windows installer window, then try again.</value></data>
   <data name="SdkMissing" xml:space="preserve"><value>WireSock SDK setup did not finish. Click Connect to try again, or </value></data>
   <data name="SdkInstallLink" xml:space="preserve"><value>install WireSock SDK 3.4.8.1 manually.</value></data>
-  <data name="ServiceStoppedUnsafe" xml:space="preserve"><value>The native service stopped while a connection may still be active. Brisa cannot confirm a safe disconnect.</value></data>
+  <data name="ServiceStoppedUnsafe" xml:space="preserve"><value>The native service stopped while a connection may still be active. Himacord cannot confirm a safe disconnect.</value></data>
   <data name="ServiceStoppingRetry" xml:space="preserve"><value>The service has not finished stopping. Please try exiting again.</value></data>
   <data name="VerificationRejected" xml:space="preserve"><value>The verification address was rejected.</value></data>
   <data name="WebView2RecoveryPrompt" xml:space="preserve"><value>Open the Microsoft download page for the WebView2 Runtime now?</value></data>
   <data name="SecondaryWindowFailed" xml:space="preserve"><value>Secondary window failed to load.</value></data>
   <data name="SaveLogFilter" xml:space="preserve"><value>Text file (*.txt)|*.txt</value></data>
   <data name="TrayOpen" xml:space="preserve"><value>Open</value></data>
-  <data name="TrayStatusFormat" xml:space="preserve"><value>Brisa: {0}</value></data>
+  <data name="TrayStatusFormat" xml:space="preserve"><value>Himacord: {0}</value></data>
   <data name="UseConfFile" xml:space="preserve"><value>Use a WireGuard .conf file instead</value></data>
   <data name="DiscordRestartNote" xml:space="preserve"><value>Discord closes and reopens for a moment when you connect or disconnect.</value></data>
   <data name="RoutePingNoReply" xml:space="preserve"><value>No reply</value></data>
@@ -143,7 +143,7 @@
   <data name="RoutePingAutomatic" xml:space="preserve"><value>Best route</value></data>
   <data name="RoutePingMeasuring" xml:space="preserve"><value>measuring</value></data>
   <data name="RoutePingMeasuredFormat" xml:space="preserve"><value>{0} ms</value></data>
-  <data name="ConnectConfirmDiscordRestart" xml:space="preserve"><value>Are you sure? Brisa will restart Discord</value></data>
+  <data name="ConnectConfirmDiscordRestart" xml:space="preserve"><value>Are you sure? Himacord will restart Discord</value></data>
   <data name="ServerWithPing" xml:space="preserve"><value>{0}, {1} ms</value></data>
   <data name="ServerOnly" xml:space="preserve"><value>{0}</value></data>
   <data name="RouteAccessibleName" xml:space="preserve"><value>{0}, server {1}</value></data>
@@ -153,7 +153,7 @@
   <data name="StageVerifyingRoute" xml:space="preserve"><value>Checking Discord’s route…</value></data>
   <data name="ServiceUnreadableResponse" xml:space="preserve"><value>The native service returned an unreadable response.</value></data>
   <data name="BackendNotInstalled" xml:space="preserve"><value>The native backend is not installed with this build.</value></data>
-  <data name="ServiceStoppedRetry" xml:space="preserve"><value>The native service stopped. You can exit Brisa and reopen it to retry.</value></data>
+  <data name="ServiceStoppedRetry" xml:space="preserve"><value>The native service stopped. You can exit Himacord and reopen it to retry.</value></data>
   <data name="ServiceActionIncomplete" xml:space="preserve"><value>The native service could not complete this action. Check the connection status before retrying.</value></data>
   <data name="ServiceTimeout" xml:space="preserve"><value>The native service did not respond in time. Check the connection status before retrying.</value></data>
   <data name="TwoFactorPrompt" xml:space="preserve"><value>Enter your password again with your two-factor code.</value></data>
@@ -165,34 +165,34 @@
   <data name="ConfigurationImported" xml:space="preserve"><value>Configuration imported.</value></data>
   <data name="ConfigurationRejected" xml:space="preserve"><value>The configuration was rejected.</value></data>
   <data name="NativeServiceUnavailable" xml:space="preserve"><value>The native service is unavailable.</value></data>
-  <data name="DetailTunnelMixedOwnership" xml:space="preserve"><value>Brisa's tunnel is still running alongside another WireSock tunnel. Close the other tunnel, then disconnect Brisa. Brisa will stay open until its tunnel can be stopped safely.</value></data>
-  <data name="DetailOwnershipUnreliable" xml:space="preserve"><value>Brisa's tunnel may still be running, but ownership could not be checked reliably. Run Brisa as administrator and retry. Brisa will stay open.</value></data>
-  <data name="DetailInstallerUnknown" xml:space="preserve"><value>WireSock installation status is unknown. Restart Brisa before connecting.</value></data>
+  <data name="DetailTunnelMixedOwnership" xml:space="preserve"><value>Himacord's tunnel is still running alongside another WireSock tunnel. Close the other tunnel, then disconnect Himacord. Himacord will stay open until its tunnel can be stopped safely.</value></data>
+  <data name="DetailOwnershipUnreliable" xml:space="preserve"><value>Himacord's tunnel may still be running, but ownership could not be checked reliably. Run Himacord as administrator and retry. Himacord will stay open.</value></data>
+  <data name="DetailInstallerUnknown" xml:space="preserve"><value>WireSock installation status is unknown. Restart Himacord before connecting.</value></data>
   <data name="DetailExternalTunnel" xml:space="preserve"><value>Another app owns the active tunnel. Close it before continuing.</value></data>
-  <data name="DetailRequiresElevation" xml:space="preserve"><value>Brisa needs administrator rights to connect. Restart as administrator, or turn on Start with Windows and Connect when Brisa opens to start elevated at sign in.</value></data>
-  <data name="DetailOwnershipUnverified" xml:space="preserve"><value>Tunnel ownership could not be verified. Run Brisa as administrator. No changes were made.</value></data>
+  <data name="DetailRequiresElevation" xml:space="preserve"><value>Himacord needs administrator rights to connect. Restart as administrator, or turn on Start with Windows and Connect when Himacord opens to start elevated at sign in.</value></data>
+  <data name="DetailOwnershipUnverified" xml:space="preserve"><value>Tunnel ownership could not be verified. Run Himacord as administrator. No changes were made.</value></data>
   <data name="DetailTunnelUnverified" xml:space="preserve"><value>The tunnel is running, but Discord routing is not verified. Disconnect and try again.</value></data>
   <data name="Backend.PROFILE_INVALID" xml:space="preserve"><value>The WireGuard profile is invalid.</value></data>
   <data name="Backend.PROFILE_INVALID_SAVED" xml:space="preserve"><value>The saved WireGuard profile is invalid. Import it again.</value></data>
   <data name="Backend.CAPTCHA_CANCELLED" xml:space="preserve"><value>Operation cancelled.</value></data>
   <data name="Backend.PROFILE_BAD_VALUE" xml:space="preserve"><value>A setting in this WireGuard file has an invalid value.</value></data>
   <data name="Backend.PROFILE_CONTROL_CHARS" xml:space="preserve"><value>This WireGuard file contains unexpected control characters.</value></data>
-  <data name="Backend.PROFILE_DIRECTIVE" xml:space="preserve"><value>This WireGuard file contains WireSock directives that Brisa does not accept. Brisa sets the app filter itself. Remove them and import again.</value></data>
+  <data name="Backend.PROFILE_DIRECTIVE" xml:space="preserve"><value>This WireGuard file contains WireSock directives that Himacord does not accept. Himacord sets the app filter itself. Remove them and import again.</value></data>
   <data name="Backend.PROFILE_DUPLICATE_KEY" xml:space="preserve"><value>This WireGuard file repeats a setting. Keep one copy of each and import again.</value></data>
-  <data name="Backend.PROFILE_DUPLICATE_SECTION" xml:space="preserve"><value>This WireGuard file has more than one Interface or Peer section. Brisa accepts one of each.</value></data>
-  <data name="Backend.PROFILE_UNKNOWN_KEY" xml:space="preserve"><value>This WireGuard file has a setting Brisa does not support. Use a standard file with only the usual Interface and Peer settings.</value></data>
-  <data name="Backend.PROFILE_UNKNOWN_SECTION" xml:space="preserve"><value>This WireGuard file has a section Brisa does not support. Only one Interface and one Peer are accepted.</value></data>
-  <data name="Backend.START_EXTERNAL_ACTIVE" xml:space="preserve"><value>Another WireSock client is running, so Brisa did not start its own tunnel. Brisa did not touch it. Close it, then try again.</value></data>
-  <data name="Backend.START_EXTERNAL_PROCESS" xml:space="preserve"><value>Another WireSock client is running, so Brisa did not start its own tunnel. Brisa did not touch it. Close it, then try again.</value></data>
-  <data name="Backend.START_EXTERNAL_SERVICE" xml:space="preserve"><value>Another app's WireSock service is running, so Brisa did not start its own tunnel. Brisa did not touch it. Stop that tunnel, then try again.</value></data>
+  <data name="Backend.PROFILE_DUPLICATE_SECTION" xml:space="preserve"><value>This WireGuard file has more than one Interface or Peer section. Himacord accepts one of each.</value></data>
+  <data name="Backend.PROFILE_UNKNOWN_KEY" xml:space="preserve"><value>This WireGuard file has a setting Himacord does not support. Use a standard file with only the usual Interface and Peer settings.</value></data>
+  <data name="Backend.PROFILE_UNKNOWN_SECTION" xml:space="preserve"><value>This WireGuard file has a section Himacord does not support. Only one Interface and one Peer are accepted.</value></data>
+  <data name="Backend.START_EXTERNAL_ACTIVE" xml:space="preserve"><value>Another WireSock client is running, so Himacord did not start its own tunnel. Himacord did not touch it. Close it, then try again.</value></data>
+  <data name="Backend.START_EXTERNAL_PROCESS" xml:space="preserve"><value>Another WireSock client is running, so Himacord did not start its own tunnel. Himacord did not touch it. Close it, then try again.</value></data>
+  <data name="Backend.START_EXTERNAL_SERVICE" xml:space="preserve"><value>Another app's WireSock service is running, so Himacord did not start its own tunnel. Himacord did not touch it. Stop that tunnel, then try again.</value></data>
   <data name="Backend.START_NOT_APPROVED" xml:space="preserve"><value>Windows did not approve the administrator step, or it did not finish in time. Approve the prompt and try again.</value></data>
-  <data name="Backend.START_NOT_CONFIRMED" xml:space="preserve"><value>WireSock started, but Brisa could not confirm it is running with Brisa's own profile. Try again.</value></data>
-  <data name="Backend.START_REFUSED_UNKNOWN" xml:space="preserve"><value>The Brisa tunnel could not be started. Check WireSock and your VPN profile, then try again.</value></data>
+  <data name="Backend.START_NOT_CONFIRMED" xml:space="preserve"><value>WireSock started, but Himacord could not confirm it is running with Himacord's own profile. Try again.</value></data>
+  <data name="Backend.START_REFUSED_UNKNOWN" xml:space="preserve"><value>The Himacord tunnel could not be started. Check WireSock and your VPN profile, then try again.</value></data>
   <data name="Backend.START_FAILED_UNCLASSIFIED" xml:space="preserve"><value>The connection could not be completed. If Discord did not reopen, open it manually. Then go to Settings &gt; Advanced &gt; Generate log and attach the log to a new issue at github.com/insxnsive/brisa/issues.</value></data>
   <data name="Backend.ROUTE_PINGS_BUSY" xml:space="preserve"><value>The route preview is unavailable while another operation is running.</value></data>
   <data name="Backend.ROUTE_PINGS_UNAVAILABLE" xml:space="preserve"><value>The route preview is unavailable in this session.</value></data>
   <data name="Backend.ROUTE_PINGS_FAILED" xml:space="preserve"><value>The route preview could not be measured. Try again.</value></data>
-  <data name="Backend.START_STATE_UNRELIABLE" xml:space="preserve"><value>Brisa could not read the WireSock state reliably, so it made no changes. Run Brisa as administrator and try again.</value></data>
+  <data name="Backend.START_STATE_UNRELIABLE" xml:space="preserve"><value>Himacord could not read the WireSock state reliably, so it made no changes. Run Himacord as administrator and try again.</value></data>
   <data name="Backend.TWO_FACTOR_REQUIRED" xml:space="preserve"><value>Enter your Proton two-factor code and try again.</value></data>
   <data name="Backend.TWO_FACTOR_INVALID" xml:space="preserve"><value>The Proton two-factor code was rejected or expired.</value></data>
   <data name="Backend.CAPTCHA_REQUIRED" xml:space="preserve"><value>Complete Proton's security check and try again.</value></data>
@@ -200,40 +200,40 @@
   <data name="Backend.NETWORK_ERROR" xml:space="preserve"><value>Could not reach Proton. Check your connection and try again.</value></data>
   <data name="Backend.TIMEOUT" xml:space="preserve"><value>Proton did not respond in time. Try again.</value></data>
   <data name="Backend.MISSING_EXECUTABLE" xml:space="preserve"><value>The packaged Proton helper is unavailable.</value></data>
-  <data name="Backend.SESSION_PERSISTENCE" xml:space="preserve"><value>The Proton session could not be saved. Close other Brisa instances and try again.</value></data>
+  <data name="Backend.SESSION_PERSISTENCE" xml:space="preserve"><value>The Proton session could not be saved. Close other Himacord instances and try again.</value></data>
   <data name="Backend.CONFIGURATION_ERROR" xml:space="preserve"><value>The WireGuard profile could not be generated. Try another route.</value></data>
   <data name="Backend.UNKNOWN" xml:space="preserve"><value>The Proton operation failed. Try again.</value></data>
-  <data name="Backend.APP_VERSION_UNSUPPORTED" xml:space="preserve"><value>Proton no longer accepts this version of Brisa. Update Brisa or import a WireGuard .conf file.</value></data>
+  <data name="Backend.APP_VERSION_UNSUPPORTED" xml:space="preserve"><value>Proton no longer accepts this version of Himacord. Update Himacord or import a WireGuard .conf file.</value></data>
   <data name="Backend.COUNTRY_UNAVAILABLE" xml:space="preserve"><value>No eligible server is available for this account and country. Choose another country or check the plan.</value></data>
   <data name="Backend.INVALID_SESSION" xml:space="preserve"><value>Your Proton session expired. Sign in again.</value></data>
   <data name="Backend.PROFILE_EMPTY" xml:space="preserve"><value>This WireGuard file is empty.</value></data>
   <data name="Backend.START_CANCELLED" xml:space="preserve"><value>The start was cancelled.</value></data>
-  <data name="Backend.WIRESOCK_SETUP_REQUIRED" xml:space="preserve"><value>WireSock setup did not finish. Brisa will guide you through it again. You can also download the SDK from https://wiresock.net/wiresock-sdk</value></data>
-  <data name="Backend.DISCORD_CHECK_FAILED" xml:space="preserve"><value>Brisa could not verify the installed Discord client. Finish any Discord update, restart Discord, then try again.</value></data>
-  <data name="Backend.DISCORD_UNAVAILABLE" xml:space="preserve"><value>Brisa could not find a usable Discord installation. Install or update Discord, open it once to finish setup, then try again.</value></data>
+  <data name="Backend.WIRESOCK_SETUP_REQUIRED" xml:space="preserve"><value>WireSock setup did not finish. Himacord will guide you through it again. You can also download the SDK from https://wiresock.net/wiresock-sdk</value></data>
+  <data name="Backend.DISCORD_CHECK_FAILED" xml:space="preserve"><value>Himacord could not verify the installed Discord client. Finish any Discord update, restart Discord, then try again.</value></data>
+  <data name="Backend.DISCORD_UNAVAILABLE" xml:space="preserve"><value>Himacord could not find a usable Discord installation. Install or update Discord, open it once to finish setup, then try again.</value></data>
   <data name="Backend.DISCORD_CHANGED" xml:space="preserve"><value>The selected Discord installation changed or is still updating. Finish updating Discord, open it once, then try again.</value></data>
   <data name="Backend.DISCORD_IDLE_NO_STABLE" xml:space="preserve"><value>Open your Discord client or install Discord Stable, then try Connect again.</value></data>
   <data name="Backend.SUNBIRD_MISMATCH" xml:space="preserve"><value>Sunbird points to a different Discord installation. Select your Phoenix installation in Sunbird, then try again.</value></data>
-  <data name="Backend.SUNBIRD_INCOMPLETE" xml:space="preserve"><value>Brisa could not verify the Sunbird installation. Repair or reinstall Sunbird, then try again.</value></data>
-  <data name="Backend.SUNBIRD_CHECK_FAILED" xml:space="preserve"><value>Brisa could not check if Phoenix is running with Sunbird. Wait for Discord to finish opening, then try again.</value></data>
+  <data name="Backend.SUNBIRD_INCOMPLETE" xml:space="preserve"><value>Himacord could not verify the Sunbird installation. Repair or reinstall Sunbird, then try again.</value></data>
+  <data name="Backend.SUNBIRD_CHECK_FAILED" xml:space="preserve"><value>Himacord could not check if Phoenix is running with Sunbird. Wait for Discord to finish opening, then try again.</value></data>
   <data name="BackendUnknown" xml:space="preserve"><value>Something went wrong. Try again.</value></data>
   <data name="Backend.WIRESOCK_STATE_UNRELIABLE" xml:space="preserve"><value>WireSock state could not be inspected reliably; no changes were made.</value></data>
-  <data name="Backend.TUNNEL_MIXED_OWNERSHIP" xml:space="preserve"><value>Brisa's tunnel is still running alongside another WireSock tunnel. Close the other tunnel, then disconnect Brisa. Brisa will stay open until its tunnel can be stopped safely.</value></data>
+  <data name="Backend.TUNNEL_MIXED_OWNERSHIP" xml:space="preserve"><value>Himacord's tunnel is still running alongside another WireSock tunnel. Close the other tunnel, then disconnect Himacord. Himacord will stay open until its tunnel can be stopped safely.</value></data>
   <data name="Backend.TUNNEL_EXTERNAL_ACTIVE" xml:space="preserve"><value>Another WireSock tunnel is active; no changes were made.</value></data>
   <data name="Backend.PROTON_HELPER_MISSING" xml:space="preserve"><value>The packaged Proton helper is unavailable.</value></data>
   <data name="Backend.NOT_SIGNED_IN" xml:space="preserve"><value>Sign in to ProtonVPN first.</value></data>
   <data name="Backend.MUTATION_BUSY" xml:space="preserve"><value>Another native backend operation is still running.</value></data>
   <data name="Backend.SIGN_OUT_WITH_TUNNEL" xml:space="preserve"><value>Disconnect the native tunnel before signing out.</value></data>
-  <data name="Backend.SIGN_OUT_PROFILE_KEPT" xml:space="preserve"><value>Signed out. Brisa kept its native tunnel profile because tunnel ownership could not be verified. Open Brisa as administrator and sign out again to finish clearing that profile.</value></data>
+  <data name="Backend.SIGN_OUT_PROFILE_KEPT" xml:space="preserve"><value>Signed out. Himacord kept its native tunnel profile because tunnel ownership could not be verified. Open Himacord as administrator and sign out again to finish clearing that profile.</value></data>
   <data name="Backend.ROUTE_CHANGE_ACTIVE" xml:space="preserve"><value>Disconnect before optimizing; active tunnels are never switched automatically.</value></data>
   <data name="Backend.PROFILE_PATH_NOT_ABSOLUTE" xml:space="preserve"><value>Select an absolute WireGuard .conf file.</value></data>
   <data name="Backend.PROFILE_UNREADABLE" xml:space="preserve"><value>The selected WireGuard file could not be read.</value></data>
-  <data name="Backend.TUNNEL_ALREADY_ACTIVE" xml:space="preserve"><value>A Brisa tunnel is already active. Disconnect it before starting a fresh Discord connection.</value></data>
+  <data name="Backend.TUNNEL_ALREADY_ACTIVE" xml:space="preserve"><value>A Himacord tunnel is already active. Disconnect it before starting a fresh Discord connection.</value></data>
   <data name="Backend.PROFILE_MISSING" xml:space="preserve"><value>Import a WireGuard profile first.</value></data>
   <data name="Backend.ROUTE_UNVERIFIED" xml:space="preserve"><value>Discord was reopened and the tunnel is running, but the routed connection could not be verified. Disconnect and try another route.</value></data>
-  <data name="Backend.TUNNEL_OWNERSHIP_UNCONFIRMED" xml:space="preserve"><value>Brisa's tunnel may still be running, but ownership could not be confirmed. Run Brisa as administrator and retry. Brisa will stay open.</value></data>
+  <data name="Backend.TUNNEL_OWNERSHIP_UNCONFIRMED" xml:space="preserve"><value>Himacord's tunnel may still be running, but ownership could not be confirmed. Run Himacord as administrator and retry. Himacord will stay open.</value></data>
   <data name="Backend.DISCORD_REOPEN_FAILED" xml:space="preserve"><value>The tunnel was stopped, but Discord could not be reopened. Open Discord manually.</value></data>
-  <data name="Backend.SDK_INSTALL_STAYS_OPEN" xml:space="preserve"><value>WireSock installation status is unknown. Brisa will stay open; restart Brisa before trying again.</value></data>
+  <data name="Backend.SDK_INSTALL_STAYS_OPEN" xml:space="preserve"><value>WireSock installation status is unknown. Himacord will stay open; restart Himacord before trying again.</value></data>
   <data name="Backend.SDK_INSTALL_DISCORD_CLOSED" xml:space="preserve"><value>Discord was closed; open it again manually.</value></data>
   <data name="Backend.CANCEL_RESTORE_UNCONFIRMED" xml:space="preserve"><value>Cancellation could not confirm normal-route restoration. Check tunnel status and Discord before retrying.</value></data>
   <data name="Backend.VERIFICATION_UNAVAILABLE" xml:space="preserve"><value>The verification window could not start. Install or repair the Microsoft Edge WebView2 Runtime, then try again.</value></data>
@@ -265,10 +265,10 @@
   <data name="NotificationsOpenLink" xml:space="preserve"><value>Open link</value></data>
   <data name="SignInRequiredFields" xml:space="preserve"><value>Enter your Proton username and password.</value></data>
   <data name="Backend.VERIFICATION_REJECTED" xml:space="preserve"><value>The verification address was rejected.</value></data>
-  <data name="ExitGuardUncertainTunnel" xml:space="preserve"><value>The native service stopped or did not answer, and a tunnel may still be active. Brisa cannot confirm a safe disconnect. Check the tunnel before reconnecting. Exit Brisa anyway?</value></data>
-  <data name="ExitGuardInstallerUnknown" xml:space="preserve"><value>WireSock installation status is unknown, and a WireSock installer window may still be open. Discord was closed. Exit Brisa anyway? Check the tunnel before reconnecting.</value></data>
+  <data name="ExitGuardUncertainTunnel" xml:space="preserve"><value>The native service stopped or did not answer, and a tunnel may still be active. Himacord cannot confirm a safe disconnect. Check the tunnel before reconnecting. Exit Himacord anyway?</value></data>
+  <data name="ExitGuardInstallerUnknown" xml:space="preserve"><value>WireSock installation status is unknown, and a WireSock installer window may still be open. Discord was closed. Exit Himacord anyway? Check the tunnel before reconnecting.</value></data>
   <data name="ExitGuardOwnershipUnverified" xml:space="preserve"><value>Tunnel ownership could not be verified. The app will stay open.</value></data>
-  <data name="ExitGuardMixedTunnel" xml:space="preserve"><value>Brisa's tunnel is still running alongside another WireSock tunnel. Close the other tunnel and retry exiting. Brisa will stay open.</value></data>
+  <data name="ExitGuardMixedTunnel" xml:space="preserve"><value>Himacord's tunnel is still running alongside another WireSock tunnel. Close the other tunnel and retry exiting. Himacord will stay open.</value></data>
   <data name="ExitGuardStopFailed" xml:space="preserve"><value>The native tunnel could not be stopped safely. The app will stay open.</value></data>
   <data name="ExitGuardDisconnectUnconfirmed" xml:space="preserve"><value>Disconnection could not be confirmed. The app will stay open.</value></data>
   <data name="MinimizeWindow" xml:space="preserve"><value>Minimize</value></data>

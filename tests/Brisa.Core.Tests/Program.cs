@@ -328,7 +328,7 @@ var tests = new (string Name, Action Run)[]
     ("failed startup offers Exit instead of a disabled Connect", () =>
     {
         var state = new HomeState(ConnectionPhase.Error, null);
-        Assert(state.PrimaryEnabled && state.PrimaryLabel == "Exit Brisa");
+        Assert(state.PrimaryEnabled && state.PrimaryLabel == "Exit Himacord");
     }),
     ("idle exit is allowed when the backend never started", () =>
     {
@@ -371,13 +371,13 @@ var tests = new (string Name, Action Run)[]
 
             var unknown = new UiTestBackendClient(new NativeSnapshot(false, false, false, true, "u", null, InspectionReliable: true, InstallerUnknown: true)) { RefuseCancel = true };
             var decision = ExitGuard.DecideAsync(unknown, true).GetAwaiter().GetResult();
-            Assert(decision.Warning == "WireSock installation status is unknown, and a WireSock installer window may still be open. Discord was closed. Exit Brisa anyway? Check the tunnel before reconnecting.");
+            Assert(decision.Warning == "WireSock installation status is unknown, and a WireSock installer window may still be open. Discord was closed. Exit Himacord anyway? Check the tunnel before reconnecting.");
 
             var unverified = Capture<InvalidOperationException>(() => ExitGuard.StopOwnedAsync(new UiTestBackendClient(new(true, false, false, false, "", null)), false).GetAwaiter().GetResult());
             Assert(unverified.Message == "Tunnel ownership could not be verified. The app will stay open.");
 
             var mixed = Capture<InvalidOperationException>(() => ExitGuard.StopOwnedAsync(new UiTestBackendClient(new NativeSnapshot(false, true, true, true, "u", null, OwnedTunnelPresent: true)), false).GetAwaiter().GetResult());
-            Assert(mixed.Message == "Brisa's tunnel is still running alongside another WireSock tunnel. Close the other tunnel and retry exiting. Brisa will stay open.");
+            Assert(mixed.Message == "Himacord's tunnel is still running alongside another WireSock tunnel. Close the other tunnel and retry exiting. Himacord will stay open.");
 
             // The failed-stop and unconfirmed-disconnect paths are unreachable with the fixture
             // backend (it always stops cleanly), so those two keys are checked at the resource.
@@ -388,7 +388,7 @@ var tests = new (string Name, Action Run)[]
 
             var decisionPt = ExitGuard.DecideAsync(new UiTestBackendClient(new NativeSnapshot(false, false, false, true, "u", null, InspectionReliable: true, InstallerUnknown: true)) { RefuseCancel = true }, true).GetAwaiter().GetResult();
             Assert(decisionPt.Warning == loc["ExitGuardInstallerUnknown"]);
-            Assert(decisionPt.Warning != "WireSock installation status is unknown, and a WireSock installer window may still be open. Discord was closed. Exit Brisa anyway? Check the tunnel before reconnecting.");
+            Assert(decisionPt.Warning != "WireSock installation status is unknown, and a WireSock installer window may still be open. Discord was closed. Exit Himacord anyway? Check the tunnel before reconnecting.");
 
             Assert(Capture<InvalidOperationException>(() => ExitGuard.StopOwnedAsync(new UiTestBackendClient(new(true, false, false, false, "", null)), false).GetAwaiter().GetResult()).Message == loc["ExitGuardOwnershipUnverified"]);
             Assert(Capture<InvalidOperationException>(() => ExitGuard.StopOwnedAsync(new UiTestBackendClient(new NativeSnapshot(false, true, true, true, "u", null, OwnedTunnelPresent: true)), false).GetAwaiter().GetResult()).Message == loc["ExitGuardMixedTunnel"]);

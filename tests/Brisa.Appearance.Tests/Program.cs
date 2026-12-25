@@ -175,7 +175,7 @@ internal static class Program
                         Check(!settingsText.Contains("Behavior"), "the old Behavior heading is gone");
                         Check(((CheckBox)view.FindName("StartupBox")).Content as string == "Start with Windows",
                             "the startup checkbox says Start with Windows");
-                        Check(settingsText.Contains("Closing the window keeps Brisa running in the tray. Use Exit in the tray menu to quit."),
+                        Check(settingsText.Contains("Closing the window keeps Himacord running in the tray. Use Exit in the tray menu to quit."),
                             "the tray note is the new copy");
                         // A mensagem carrega as medidas: num runner com fonte de fallback o
                         // excesso aparece aqui, e o número diz se é um pixel ou uma seção inteira.
@@ -192,7 +192,7 @@ internal static class Program
                         Check(details.TranslatePoint(new Point(), view).Y > ((CheckBox)view.FindName("StartupBox")).TranslatePoint(new Point(), view).Y,
                             "the details checkbox sits under Start with Windows in General");
                         var autoConnect = (CheckBox)view.FindName("AutoConnectBox");
-                        Check(autoConnect.Content as string == "Connect when Brisa opens", "the auto-connect preference is labelled Connect when Brisa opens");
+                        Check(autoConnect.Content as string == "Connect when Himacord opens", "the auto-connect preference is labelled Connect when Himacord opens");
                         Check(autoConnect.IsChecked == false, "auto-connect is off by default");
                         var startupTop = ((CheckBox)view.FindName("StartupBox")).TranslatePoint(new Point(), view).Y;
                         var autoConnectTop = autoConnect.TranslatePoint(new Point(), view).Y;
@@ -201,7 +201,7 @@ internal static class Program
                         var beforeSettingsLang = Brisa.Localization.LocalizationManager.Current.Language;
                         Brisa.Localization.LocalizationManager.Current.Apply(Brisa.Localization.LocalizationManager.PortugueseBrazil);
                         window.UpdateLayout();
-                        Check(autoConnect.Content as string == "Conectar ao abrir o Brisa", "Portuguese Settings translates AutoConnect");
+                        Check(autoConnect.Content as string == "Conectar ao abrir o Himacord", "Portuguese Settings translates AutoConnect");
                         Check(settingsScroll.ScrollableHeight == 0, "Portuguese Settings does not scroll at minimum size: scrollable=" + settingsScroll.ScrollableHeight.ToString("0.#"));
                         Brisa.Localization.LocalizationManager.Current.Apply(beforeSettingsLang);
                         window.UpdateLayout();
@@ -307,7 +307,7 @@ internal static class Program
                 }
                 foreach (var (phase, message, label) in new[]
                 {
-                    (UpdatePhase.Current, "Brisa is up to date.", "UpToDate"),
+                    (UpdatePhase.Current, "Himacord is up to date.", "UpToDate"),
                     (UpdatePhase.Ready, "Version 0.1.0-beta.10 is ready. Restart to update.", "UpdateAvailable"),
                 })
                 {

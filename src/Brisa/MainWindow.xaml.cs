@@ -167,10 +167,10 @@ public partial class MainWindow : Window
         RouteValueRow.SizeChanged += (_, _) => FitRouteText();
         RouteDetails.SizeChanged += (_, _) => FitRouteText(); _settings = settings; _smokeOutput = smokeOutput; _updates = updates;
         _traffic = traffic ?? new InterfaceTrafficSource();
-        _exitWarning = exitWarning ?? (message => { MessageBox.Show(this, message, "Brisa", MessageBoxButton.OK, MessageBoxImage.Warning); });
+        _exitWarning = exitWarning ?? (message => { MessageBox.Show(this, message, "Himacord", MessageBoxButton.OK, MessageBoxImage.Warning); });
         // Leaving with an unknown installer state is allowed, but only after the user says so:
         // the window may still be showing a vendor installer, and Discord was already closed.
-        _exitConfirm = exitConfirm ?? (message => MessageBox.Show(this, message, "Exit Brisa", MessageBoxButton.YesNo, MessageBoxImage.Warning, MessageBoxResult.No) == MessageBoxResult.Yes);
+        _exitConfirm = exitConfirm ?? (message => MessageBox.Show(this, message, "Exit Himacord", MessageBoxButton.YesNo, MessageBoxImage.Warning, MessageBoxResult.No) == MessageBoxResult.Yes);
         _notice = notice ?? (message => { MessageBox.Show(this, message, "Route", MessageBoxButton.OK, MessageBoxImage.Warning); });
         SetState(_state);
         // Troca de idioma repinta esta janela, que continua a mesma: nada Ã© fechado, entÃ£o o tÃºnel
@@ -717,7 +717,7 @@ public partial class MainWindow : Window
             if (!result.Success && !(result.Code == "ROUTE_UNVERIFIED" && _state.Phase == ConnectionPhase.Connected))
             {
                 if (CommandFailureNotice is not null) CommandFailureNotice(result.Code, result.Message);
-                else Localization.BackendText.Show(this, result.Code, result.Message, "Brisa");
+                else Localization.BackendText.Show(this, result.Code, result.Message, "Himacord");
             }
         }
         catch (OperationCanceledException) { if (!_closing) await RefreshSnapshotAsync(IssueTicket(fromOperation: true), TimeSpan.FromSeconds(20)); }
@@ -979,7 +979,7 @@ public partial class MainWindow : Window
             PageTitle.Visibility = Visibility.Collapsed;
             _navigationEpoch++;
         }
-        catch { if (!_closing) MessageBox.Show(this, Localization.LocalizationManager.Current["AccountOperationStopping"], "Brisa", MessageBoxButton.OK, MessageBoxImage.Warning); }
+        catch { if (!_closing) MessageBox.Show(this, Localization.LocalizationManager.Current["AccountOperationStopping"], "Himacord", MessageBoxButton.OK, MessageBoxImage.Warning); }
         finally
         {
             _navigationBusy = false; BackButton.IsEnabled = true; UpdateActionAvailability();

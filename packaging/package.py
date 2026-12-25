@@ -304,7 +304,7 @@ def package(skip_build=False, output=None, version=None, allow_dirty=False):
         shutil.rmtree(release)
     run([tool('dotnet'), 'tool', 'restore'])
     run([tool('dotnet'), 'tool', 'run', 'vpk', 'pack', '--packId', 'Brisa', '--packVersion', version,
-         '--packTitle', 'Brisa', '--packAuthors', 'insxnsive; GoLiveBypass contributors', '--packDir', dest,
+         '--packTitle', 'Himacord', '--packAuthors', 'insxnsive; GoLiveBypass contributors', '--packDir', dest,
          '--mainExe', 'Brisa.exe', '--channel', 'win', '--runtime', 'win-x64', '--delta', 'None',
          # The .NET runtime is not bundled: Setup installs it when the PC lacks it.
          '--framework', 'net10.0-x64-desktop',

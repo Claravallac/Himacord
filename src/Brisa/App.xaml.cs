@@ -57,7 +57,7 @@ public partial class App : System.Windows.Application
             {
                 // An elevated relaunch under another account would use that account's settings and session.
                 Brisa.Localization.LocalizationManager.Current.Apply(Brisa.Localization.LocalizationManager.System);
-                MessageBox.Show(Brisa.Localization.LocalizationManager.Current["ElevationWrongUser"], "Brisa", MessageBoxButton.OK, MessageBoxImage.Warning);
+                MessageBox.Show(Brisa.Localization.LocalizationManager.Current["ElevationWrongUser"], "Himacord", MessageBoxButton.OK, MessageBoxImage.Warning);
                 Shutdown();
                 return;
             }
@@ -170,7 +170,7 @@ public partial class App : System.Windows.Application
         var window = new MainWindow(backend, settings, smokeOutput, _updates, traffic: traffic, autoRouteScan: !isolated, autoConnect: !isolated, notifications: _notifications);
         MainWindow = window;
         _instance?.Listen(() => Dispatcher.BeginInvoke(new Action(() => ShowFromActivation(window))));
-        if (isolated) window.Title = traffic is null ? "Brisa — UI Test (No Network)" : "Brisa — UI Test (No Network, simulated counters)";
+        if (isolated) window.Title = traffic is null ? "Himacord — UI Test (No Network)" : "Himacord — UI Test (No Network, simulated counters)";
         window.Show();
         // The tray (Windows Forms plus the exe icon) and the updater are not needed to paint.
         // ContextIdle runs after Render and Loaded, so the first frame is already on screen, and

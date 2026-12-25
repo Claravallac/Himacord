@@ -155,13 +155,13 @@ internal static class UxTests
 
         Click(primary); Pump(() => (primary.Content as string) != "Connect");
         check(!backend.Commands.Contains("connect"), "the first click only arms the Discord restart confirmation");
-        check(primary.Content as string == "Are you sure? Brisa will restart Discord", "the first click explains the restart");
+        check(primary.Content as string == "Are you sure? Himacord will restart Discord", "the first click explains the restart");
 
         var loc = Brisa.Localization.LocalizationManager.Current;
         loc.Apply(Brisa.Localization.LocalizationManager.PortugueseBrazil);
-        check(primary.Content as string == "Tem certeza? O Brisa vai reiniciar o Discord", "the confirmation follows a live language switch");
+        check(primary.Content as string == "Tem certeza? O Himacord vai reiniciar o Discord", "the confirmation follows a live language switch");
         loc.Apply(Brisa.Localization.LocalizationManager.English);
-        check(primary.Content as string == "Are you sure? Brisa will restart Discord", "switching back restores the English confirmation");
+        check(primary.Content as string == "Are you sure? Himacord will restart Discord", "switching back restores the English confirmation");
 
         var page = (ContentControl)main.FindName("PageHost");
         Click((Button)main.FindName("SettingsButton")); Pump(() => page.Content is SettingsView);

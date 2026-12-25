@@ -18,12 +18,13 @@
 
 O Himacord é um fork do [Brisa VPN](https://github.com/insxnsive/brisa) com visual próprio. Ele usa WireGuard, através do WireSock, para colocar apenas o Discord no túnel.
 
-> O nome **Brisa** ainda aparece dentro do app, no instalador e nos nomes dos arquivos.
+> O app se chama Himacord na tela. Arquivos internos, como `Brisa.exe` e a pasta de dados, mantêm o nome original.
 
 O que muda em relação ao original (dezembro de 2026):
 
 - Ícone novo: um gatinho branco espiando em fundo roxo.
 - Barra de título própria, com botões de minimizar e fechar no estilo do app.
+- Tema roxo e nome Himacord.
 
 ## Recursos
 

@@ -84,71 +84,69 @@ public sealed class SettingsStore
             brush.Freeze();
             return brush;
         }
-        app.Resources["NativeBackground"] = SystemParameters.HighContrast ? System.Windows.SystemColors.WindowBrush : Brush(dark ? "#202020" : "#F3F3F3");
+        app.Resources["NativeBackground"] = SystemParameters.HighContrast ? System.Windows.SystemColors.WindowBrush : Brush(dark ? "#17141F" : "#F4F2FA");
         app.Resources["NativeForeground"] = SystemParameters.HighContrast ? System.Windows.SystemColors.WindowTextBrush : Brush(dark ? "#F4F4F4" : "#1A1A1A");
-        app.Resources["NativeSurface"] = SystemParameters.HighContrast ? System.Windows.SystemColors.ControlBrush : Brush(dark ? "#2B2B2B" : "#FFFFFF");
+        app.Resources["NativeSurface"] = SystemParameters.HighContrast ? System.Windows.SystemColors.ControlBrush : Brush(dark ? "#221D30" : "#FFFFFF");
         app.Resources["NativeSecondary"] = SystemParameters.HighContrast ? System.Windows.SystemColors.WindowTextBrush : Brush(dark ? "#C5C5C5" : "#5D5D5D");
-        app.Resources["NativeStroke"] = SystemParameters.HighContrast ? System.Windows.SystemColors.WindowTextBrush : Brush(dark ? "#353535" : "#E5E5E5");
+        app.Resources["NativeStroke"] = SystemParameters.HighContrast ? System.Windows.SystemColors.WindowTextBrush : Brush(dark ? "#342C4A" : "#E6E1F4");
         // Missing prerequisite. Windows' own error red: 5.2:1 on the light page, 6.4:1 on dark.
         app.Resources["NativeDanger"] = SystemParameters.HighContrast ? System.Windows.SystemColors.WindowTextBrush : Brush(dark ? "#FF99A4" : "#C42B1C");
-        app.Resources["NativeIconSurface"] = SystemParameters.HighContrast ? System.Windows.SystemColors.ControlBrush : Brush(dark ? "#363636" : "#F3F3F3");
+        app.Resources["NativeIconSurface"] = SystemParameters.HighContrast ? System.Windows.SystemColors.ControlBrush : Brush(dark ? "#342C4A" : "#ECE8F8");
         // Hover e pressionado precisam ser distinguíveis, e no tema claro o fundo da página já é
         // #F3F3F3: um hover nessa cor seria invisível, então os dois passos descem.
-        app.Resources["NativeIconSurfaceHover"] = SystemParameters.HighContrast ? System.Windows.SystemColors.HighlightBrush : Brush(dark ? "#363636" : "#E8E8E8");
-        app.Resources["NativeIconSurfacePressed"] = SystemParameters.HighContrast ? System.Windows.SystemColors.HighlightBrush : Brush(dark ? "#4A4A4A" : "#DCDCDC");
+        app.Resources["NativeIconSurfaceHover"] = SystemParameters.HighContrast ? System.Windows.SystemColors.HighlightBrush : Brush(dark ? "#3D3457" : "#E2DCF4");
+        app.Resources["NativeIconSurfacePressed"] = SystemParameters.HighContrast ? System.Windows.SystemColors.HighlightBrush : Brush(dark ? "#4A3F69" : "#D6CDF0");
 
-        // Um acento só para "conectado/protegido": o teal da marca. Salmon continua sendo só ação.
-        // O fundo é o mesmo teal em baixa opacidade, resolvido por tema porque #125B50 sobre #2B2B2B
-        // fica indistinguível do cartão.
+        // Um acento só para "conectado/protegido": um tom claro do roxo da marca.
+        // O fundo é um roxo discreto, resolvido por tema.
         app.Resources["NativeStatusConnectedSurface"] = SystemParameters.HighContrast
-            ? System.Windows.SystemColors.HighlightBrush : Brush(dark ? "#1E3A35" : "#E3F1EE");
+            ? System.Windows.SystemColors.HighlightBrush : Brush(dark ? "#2F2650" : "#ECE8FB");
         app.Resources["NativeStatusConnected"] = SystemParameters.HighContrast
-            ? System.Windows.SystemColors.HighlightTextBrush : Brush(dark ? "#4FD1B8" : "#125B50");
-        // O gráfico usa o teal do estado conectado: o preenchimento é a mesma cor a 15%, e a linha
+            ? System.Windows.SystemColors.HighlightTextBrush : Brush(dark ? "#B7A5F7" : "#5B3DC2");
+        // O gráfico usa a cor do estado conectado: o preenchimento é a mesma cor a 15%, e a linha
         // de upload é neutra e tracejada, porque só o download é o dado que importa ler.
-        var chartTint = dark ? "#4FD1B8" : "#125B50";
+        var chartTint = dark ? "#B7A5F7" : "#5B3DC2";
         app.Resources["NativeChartFill"] = SystemParameters.HighContrast
             ? System.Windows.SystemColors.HighlightBrush : FadedBrush(chartTint, 0.15);
         app.Resources["NativeChartLine"] = SystemParameters.HighContrast
             ? System.Windows.SystemColors.GrayTextBrush : Brush(dark ? "#B4B4B4" : "#5A5A5A");
         // A cor de destaque é da marca, não a do Windows. O Fluent deriva o botão primário do accent
-        // do sistema, e nesta máquina ele saía vermelho de erro no tema claro. Mesma matiz do salmão
-        // do tema escuro, escurecida no claro até passar 4.5:1 contra o rótulo branco.
+        // do sistema, e nesta máquina ele saía vermelho de erro no tema claro. O rótulo branco passa de 4.5:1 sobre o roxo.
         if (!SystemParameters.HighContrast)
         {
             // Idle, hover e pressionado existem porque o Fluent claro usava a mesma cor nos três: sem
             // degrau, o botão não responde ao ponteiro. Todos mantêm o rótulo acima de 4.5:1.
-            var accentFill = dark ? "#F38064" : "#C74626";
-            var accentHover = dark ? "#FA9E88" : "#B64023";
-            var accentPressed = dark ? "#DB6B50" : "#A53A1F";
-            var accentLabel = dark ? "#000000" : "#FFFFFF";
+            // O mesmo roxo do ícone e do botão de fechar.
+            var accentFill = "#6C4BD8";
+            var accentHover = dark ? "#7A5BE0" : "#5F40C9";
+            var accentPressed = "#5737B8";
+            var accentLabel = "#FFFFFF";
             app.Resources["AccentButtonBackground"] = Brush(accentFill);
             app.Resources["AccentButtonBackgroundPointerOver"] = Brush(accentHover);
             app.Resources["AccentButtonBackgroundPressed"] = Brush(accentPressed);
             app.Resources["AccentButtonForeground"] = Brush(accentLabel);
             app.Resources["AccentButtonForegroundPointerOver"] = Brush(accentLabel);
             // Hyperlink herda a cor de destaque do sistema no Fluent: no tema claro saía vinho,
-            // não o coral fixado. 4.85:1 no claro e 5.45:1 no escuro sobre o cartão.
+            // não o roxo fixado.
             // 12a: no botão de acento desabilitado o Fluent pintava texto branco sobre cinza claro
             // (1.4:1). O rótulo desabilitado precisa ser lido: 5.63:1 no claro, 5.49:1 no escuro.
             app.Resources["AccentButtonBackgroundDisabled"] = SystemParameters.HighContrast
-                ? System.Windows.SystemColors.ControlBrush : Brush(dark ? "#3A3A3A" : "#E8E8E8");
+                ? System.Windows.SystemColors.ControlBrush : Brush(dark ? "#342C4A" : "#E6E1F4");
             app.Resources["AccentButtonForegroundDisabled"] = SystemParameters.HighContrast
                 ? System.Windows.SystemColors.GrayTextBrush : Brush(dark ? "#B4B4B4" : "#5A5A5A");
             app.Resources["AccentButtonBorderBrushDisabled"] = SystemParameters.HighContrast
-                ? System.Windows.SystemColors.ControlBrush : Brush(dark ? "#3A3A3A" : "#E8E8E8");
-            // Links sit on both the #F3F3F3 page and white cards. The light coral fill is too pale for text there,
-            // so light mode uses a darker shade of the same hue: 4.7:1 on the page and 5.2:1 on a card.
-            app.Resources["NativeLinkForeground"] = SystemParameters.HighContrast ? System.Windows.SystemColors.HotTrackBrush : Brush(dark ? accentFill : "#BF4223");
-            app.Resources["NativeLinkForegroundPointerOver"] = SystemParameters.HighContrast ? System.Windows.SystemColors.HotTrackBrush : Brush(accentHover);
+                ? System.Windows.SystemColors.ControlBrush : Brush(dark ? "#342C4A" : "#E6E1F4");
+            // Links sit on both the #F3F3F3 page and white cards. Each theme uses its own shade of the brand purple for text.
+            app.Resources["NativeLinkForeground"] = SystemParameters.HighContrast ? System.Windows.SystemColors.HotTrackBrush : Brush(dark ? "#B7A5F7" : "#5B3DC2");
+            app.Resources["NativeLinkForegroundPointerOver"] = SystemParameters.HighContrast ? System.Windows.SystemColors.HotTrackBrush : Brush(dark ? "#CDBFFA" : "#4A2FA8");
             app.Resources["AccentFillColorDefaultBrush"] = Brush(accentFill);
             app.Resources["AccentFillColorSecondaryBrush"] = Brush(accentFill);
             app.Resources["AccentFillColorTertiaryBrush"] = Brush(accentFill);
-            app.Resources["AccentTextFillColorPrimaryBrush"] = Brush(accentFill);
-            app.Resources["AccentTextFillColorSecondaryBrush"] = Brush(accentFill);
+            app.Resources["AccentTextFillColorPrimaryBrush"] = Brush(dark ? "#B7A5F7" : "#5B3DC2");
+            app.Resources["AccentTextFillColorSecondaryBrush"] = Brush(dark ? "#B7A5F7" : "#5B3DC2");
             // O CheckBox e o RadioButton do Fluent não usam AccentFillColor*: a marca sai do
             // SystemAccentColor, uma cor, não um brush. Sem fixar a cor, o tema claro desenhava
-            // #C21C14 (o destaque do Windows) em vez do coral fixado.
+            // #C21C14 (o destaque do Windows) em vez do roxo fixado.
             var accentColor = (System.Windows.Media.Color)System.Windows.Media.ColorConverter.ConvertFromString(accentFill);
             app.Resources["SystemAccentColor"] = accentColor;
             app.Resources["SystemAccentColorLight1"] = accentColor;

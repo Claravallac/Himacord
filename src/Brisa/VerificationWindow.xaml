@@ -1,5 +1,5 @@
 <Window x:Class="Brisa.VerificationWindow" xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml" xmlns:loc="clr-namespace:Brisa.Localization" xmlns:controls="clr-namespace:Brisa.Controls"
-        Title="Brisa" Width="460" Height="610" MinWidth="420" MinHeight="520" WindowStartupLocation="CenterOwner">
+        Title="Himacord" Width="460" Height="610" MinWidth="420" MinHeight="520" WindowStartupLocation="CenterOwner">
   <WindowChrome.WindowChrome>
     <WindowChrome CaptionHeight="34" ResizeBorderThickness="6" GlassFrameThickness="0,0,0,1" CornerRadius="0" UseAeroCaptionButtons="False"/>
   </WindowChrome.WindowChrome>

@@ -13,8 +13,9 @@
     <Version>1.0.7</Version>
     <Authors>insxnsive</Authors>
     <PackageLicenseExpression>GPL-3.0-or-later</PackageLicenseExpression>
-    <Product>Brisa</Product>
-    <Description>Native Windows client for Brisa.</Description>
+    <Product>Himacord</Product>
+    <AssemblyTitle>Himacord</AssemblyTitle>
+    <Description>Himacord</Description>
     <NoWarn>$(NoWarn);WPF0001;WFO0003</NoWarn>
   </PropertyGroup>
   <ItemGroup>

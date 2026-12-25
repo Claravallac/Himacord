@@ -437,9 +437,9 @@ class TrayAndRouteContracts(unittest.TestCase):
             return (hi + 0.05) / (lo + 0.05)
 
         settings = (ROOT / 'Services/SettingsStore.cs').read_text(encoding='utf-8')
-        self.assertIn('Brush(dark ? accentFill : "#BF4223")', settings)
-        self.assertGreaterEqual(ratio('#BF4223', '#F3F3F3'), 4.5)
-        self.assertGreaterEqual(ratio('#BF4223', '#FFFFFF'), 4.5)
+        self.assertIn('Brush(dark ? "#B7A5F7" : "#5B3DC2")', settings)
+        self.assertGreaterEqual(ratio('#5B3DC2', '#F4F2FA'), 4.5)
+        self.assertGreaterEqual(ratio('#5B3DC2', '#FFFFFF'), 4.5)
 
     def test_tray_and_route_strings_exist_in_both_languages_without_dashes(self):
         dashes = {chr(0x2013), chr(0x2014)}

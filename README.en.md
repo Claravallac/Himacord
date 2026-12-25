@@ -18,12 +18,13 @@
 
 Himacord is a fork of [Brisa VPN](https://github.com/insxnsive/brisa) with its own look. It uses WireGuard, through WireSock, to put only Discord in the tunnel.
 
-> The name **Brisa** still shows inside the app, the installer and the file names.
+> The app is called Himacord on screen. Internal files, such as `Brisa.exe` and the data folder, keep the original name.
 
 What differs from the original (December 2026):
 
 - New icon: a white kitten peeking over a purple background.
 - Custom title bar, with minimize and close buttons in the app's style.
+- Purple theme and the Himacord name.
 
 ## Features
 

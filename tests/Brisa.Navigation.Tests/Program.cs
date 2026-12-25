@@ -532,7 +532,7 @@ internal static class Program
             Check(!early.Commands.Contains("optimize"), "a user action before the scan starts skips it for this launch");
             earlyMain.RequestExit(); Pump(() => !earlyMain.IsVisible);
 
-            // F2: Connect when Brisa opens, persisted in Settings, coordinated with the Proton route scan.
+            // F2: Connect when Himacord opens, persisted in Settings, coordinated with the Proton route scan.
             var settingsProbe = new CountingBackend();
             var settingsMain = new MainWindow(settingsProbe, store);
             settingsMain.Show(); settingsMain.InitializeAsync().GetAwaiter().GetResult();

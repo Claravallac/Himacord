@@ -41,7 +41,7 @@ public sealed class TrayService : IDisposable
         // Whether the main action is available also depends on pages and busy work that do not
         // change the Home state, so it is read again whenever the menu opens.
         _menu.Opening += OnMenuOpening;
-        _icon = new System.Windows.Forms.NotifyIcon { Text = "Brisa", Icon = _productIcon ?? SystemIcons.Application, ContextMenuStrip = _menu };
+        _icon = new System.Windows.Forms.NotifyIcon { Text = "Himacord", Icon = _productIcon ?? SystemIcons.Application, ContextMenuStrip = _menu };
         _icon.DoubleClick += (_, _) => window.ShowFromActivation();
         if (showNotifyIcon)
         {
