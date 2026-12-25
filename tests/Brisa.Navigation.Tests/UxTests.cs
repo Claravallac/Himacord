@@ -270,7 +270,7 @@ internal static class UxTests
         var items = tray.MenuItems;
         check(!tray.IconVisible, "no icon appears on the desktop when the test seam is off");
         check(items.Count == 5 && items[3] is System.Windows.Forms.ToolStripSeparator, "status, Open, main action, separator, Exit");
-        check(!items[0].Enabled && items[0].Text == "Brisa: " + main.CurrentHomeState.StatusText, "the status line is read only: " + items[0].Text);
+        check(!items[0].Enabled && items[0].Text == "Himacord: " + main.CurrentHomeState.StatusText, "the status line is read only: " + items[0].Text);
         check(items[1].Text == "Open" && items[4].Text == "Exit", "Open and Exit keep their labels");
         check(items[2].Text == "Connect" && items[2].Enabled && items[2].Available, "the main action mirrors Home");
         check(tray.TooltipText == items[0].Text, "the tooltip carries the status line");
@@ -278,14 +278,14 @@ internal static class UxTests
         // The menu follows Home: connected shows the server and offers Disconnect.
         backend.State = backend.State with { Connected = true, TunnelActive = true, OwnedTunnelPresent = true, Route = new RouteInfo("SV#43", "SV", 40) };
         main.InitializeAsync(openAccount: false).GetAwaiter().GetResult();
-        check(tray.MenuItems[0].Text == "Brisa: Connected (SV#43)" && tray.MenuItems[2].Text == "Disconnect" && tray.MenuItems[2].Enabled, "connected: " + tray.MenuItems[0].Text);
-        check(tray.TooltipText == "Brisa: Connected (SV#43)", "the tooltip follows too");
+        check(tray.MenuItems[0].Text == "Himacord: Connected (SV#43)" && tray.MenuItems[2].Text == "Disconnect" && tray.MenuItems[2].Enabled, "connected: " + tray.MenuItems[0].Text);
+        check(tray.TooltipText == "Himacord: Connected (SV#43)", "the tooltip follows too");
         backend.State = backend.State with { Route = new RouteInfo(new string('S', 100), "SV", 40) };
         main.InitializeAsync(openAccount: false).GetAwaiter().GetResult();
         check(tray.TooltipText.Length <= 63 && tray.TooltipText.EndsWith("...") && tray.MenuItems[0].Text.Contains(new string('S', 100)), "a 100 character server name is cut in the tooltip only: " + tray.TooltipText.Length);
         backend.State = backend.State with { Route = new RouteInfo("  ", "SV", 40) };
         main.InitializeAsync(openAccount: false).GetAwaiter().GetResult();
-        check(tray.MenuItems[0].Text == "Brisa: Connected", "a blank server adds no brackets");
+        check(tray.MenuItems[0].Text == "Himacord: Connected", "a blank server adds no brackets");
 
         // A page being open, or busy work, switches the action off without hiding it.
         Click((Button)main.FindName("SettingsButton")); Pump(() => page.Content is SettingsView);
@@ -298,7 +298,7 @@ internal static class UxTests
         // The language is applied in place.
         loc.Apply(Brisa.Localization.LocalizationManager.PortugueseBrazil);
         check(tray.MenuItems[1].Text == "Abrir" && tray.MenuItems[4].Text == "Sair", "Open and Exit follow the language");
-        check(tray.MenuItems[2].Text == main.CurrentHomeState.PrimaryLabel && tray.MenuItems[0].Text.StartsWith("Brisa: ") && tray.MenuItems[0].Text.Contains(main.CurrentHomeState.StatusText), "the status and the main action follow it too");
+        check(tray.MenuItems[2].Text == main.CurrentHomeState.PrimaryLabel && tray.MenuItems[0].Text.StartsWith("Himacord: ") && tray.MenuItems[0].Text.Contains(main.CurrentHomeState.StatusText), "the status and the main action follow it too");
         loc.Apply(Brisa.Localization.LocalizationManager.English);
         check(tray.MenuItems[1].Text == "Open", "and back");
 
